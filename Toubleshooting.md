@@ -8,4 +8,5 @@ Open an issue on GitHub so that we can get it fixed
 
 **I can't boot into the current generation, how do I roll back?**
 
-Add `arnix.rollback` to your kernel parameters.
+(v3 or later) Add `arnix.rollback` to your kernel parameters.
+(otherwise) Same thing, but add `rollback` instead.
