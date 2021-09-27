@@ -5,3 +5,7 @@ This is a bug in the update script. To resolve this issue, edit /arnix/bin/updat
 **X failed**
 
 Open an issue on GitHub so that we can get it fixed
+
+**I can't boot into the current generation, how do I roll back?**
+
+Add `arnix.rollback` to your kernel parameters.
